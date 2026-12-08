@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div><p class="footer-name">Ananda Krishnan S. R.</p><p>Research & engineering</p><p><a href="mailto:anandakrishnansr98@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/anandakrishnansr">LinkedIn</a> · <a href="https://github.com/Ananda-Research-Lab">GitHub</a></p></div>
+    <nav aria-label="Footer navigation"><ul>
+      {% for item in site.data.navigation %}
+        {% if item.children %}{% for child in item.children %}<li><a href="{{ child.url | relative_url }}">{{ child.title }}</a></li>{% endfor %}
+        {% else %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>{% endif %}
+      {% endfor %}
+    </ul></nav>
+    <a class="back-top" href="#top">Back to top</a>
+  </div>
+</footer>

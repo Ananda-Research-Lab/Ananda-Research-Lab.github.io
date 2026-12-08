@@ -1,0 +1,10 @@
+<article class="project-card">
+  {% assign card_gallery = site.data.galleries[include.project.slug] %}
+  {% assign card_image = card_gallery.featured %}
+  {% if page.url == '/' and card_gallery.homepage_featured %}{% assign card_image = card_gallery.homepage_featured %}{% endif %}
+  {% if card_image %}<a class="project-card-image" href="{{ include.project.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ card_image.src | relative_url }}" alt="" width="{{ card_image.width }}" height="{{ card_image.height }}" loading="lazy"></a>{% endif %}
+  <div class="card-meta"><span>{{ include.project.institution }}</span><span>{{ include.project.kind }}</span></div>
+  <h3><a href="{{ include.project.url | relative_url }}">{{ include.project.title }}</a></h3>
+  <p>{{ include.project.summary }}</p>
+  <ul class="tags" aria-label="Methods">{% for tag in include.project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+</article>

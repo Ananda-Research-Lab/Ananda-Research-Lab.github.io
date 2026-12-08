@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<div class="shell">
+  <header class="page-heading"><p class="eyebrow">{{ page.eyebrow }}</p><h1>{{ page.title }}</h1></header>
+  <div class="prose listing-intro">{{ content }}</div>
+  {% for group in page.groups %}
+  <section class="project-group" aria-labelledby="{{ group.id }}">
+    <div class="section-heading"><h2 id="{{ group.id }}">{{ group.title }}</h2></div>
+    <div class="project-grid">{% for slug in group.projects %}{% assign project = site.projects | where: 'slug', slug | first %}{% include project-card.html project=project %}{% endfor %}</div>
+  </section>
+  {% endfor %}
+</div>

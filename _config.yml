@@ -1,0 +1,50 @@
+title: "Ananda Krishnan S. R."
+description: "Research and engineering across sensor hardware, signal acquisition, signal processing and machine learning."
+url: "https://ananda-research-lab.github.io"
+baseurl: ""
+lang: en
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  auto_ids: true
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+exclude:
+  - Home.lnk
+  - Ananda_Portfolio_Gallery_Update
+  - docs
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - .bundle
+  - .local-preview
+  - .store
+  - LICENSE
+  - node_modules
+  - private
+  - portfolio-evidence-review
+  - "*.zip"
+  - "*.docx"
+  - "*.doc"
+  - "*.tmp"
+  - "*.bak"
+  - "*.log"
+  - "*.pem"
+  - "*.key"
+  - __pycache__
+strict_front_matter: true

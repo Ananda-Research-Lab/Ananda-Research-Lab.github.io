@@ -1,0 +1,35 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+.local-preview/
+.store/
+Home.lnk
+Ananda_Portfolio_Gallery_Update/
+# Internal documents and one-off private asset processing
+docs/
+scripts/extract_visual_assets.py
+scripts/organize_visual_assets.py
+scripts/generate_cv.py
+scripts/remove-gallery-exclusions.ps1
+private/
+portfolio-evidence-review/
+.env
+.env.*
+*.pem
+*.key
+*.docx
+*.doc
+*.zip
+# Dependencies, caches and temporary files
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+*.log
+~$*
+.DS_Store
+Thumbs.db

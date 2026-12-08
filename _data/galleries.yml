@@ -1,0 +1,626 @@
+{
+  "parkinsonian-tremor-analysis": {
+    "assets": [
+      {
+        "src": "/assets/images/galleries/parkinsonian-tremor-analysis/TRAINING-03-PHOTO-08.png",
+        "alt": "Biomedical signal acquisition equipment",
+        "caption": "Biomedical signal acquisition equipment",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 258,
+        "section": "setup"
+      }
+    ],
+    "featured": {
+      "src": "/assets/images/galleries/parkinsonian-tremor-analysis/TRAINING-03-PHOTO-08.png",
+      "alt": "Biomedical signal acquisition equipment",
+      "caption": "Biomedical signal acquisition equipment",
+      "credit": "Research experience photographs",
+      "width": 258,
+      "height": 258,
+      "section": "setup"
+    },
+    "homepage_featured": {
+      "src": "/assets/images/featured/TRAINING-03-PHOTO-12.png",
+      "alt": "EMG electrode placement on the forearm",
+      "caption": "EMG electrode placement on the forearm",
+      "credit": "Research experience photographs",
+      "width": 258,
+      "height": 258
+    }
+  },
+  "radiation-detector-readout": {
+    "assets": [],
+    "homepage_featured": {
+      "src": "/assets/images/featured/MTECH-08.jpg",
+      "alt": "Experimental radiation-detector readout waveform",
+      "caption": "Experimental radiation-detector readout waveform",
+      "credit": "M.Tech research report",
+      "width": 1024,
+      "height": 600
+    }
+  },
+  "binaural-sound-localisation": {
+    "assets": [
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-15.jpg",
+        "alt": "Acoustic experiment setup",
+        "caption": "Acoustic experiment setup",
+        "credit": "MSc research report, CUSAT",
+        "width": 4032,
+        "height": 2268,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-14.jpg",
+        "alt": "Preliminary binaural acoustic setup design showing microphone positions and source geometry",
+        "caption": "Preliminary binaural acoustic setup design showing microphone positions and source geometry",
+        "credit": "MSc research report, CUSAT",
+        "width": 740,
+        "height": 405,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-05.jpg",
+        "alt": "CNN model configurations",
+        "caption": "CNN model configurations",
+        "credit": "MSc research report, CUSAT",
+        "width": 870,
+        "height": 316,
+        "section": "methodology"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-06.jpg",
+        "alt": "CNN architecture",
+        "caption": "CNN architecture",
+        "credit": "MSc research report, CUSAT",
+        "width": 405,
+        "height": 666,
+        "section": "methodology"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-07.jpg",
+        "alt": "Training accuracy comparison of six CNN models",
+        "caption": "Training accuracy comparison of six CNN models",
+        "credit": "MSc research report, CUSAT",
+        "width": 560,
+        "height": 304,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-08.jpg",
+        "alt": "Training loss comparison of six CNN models",
+        "caption": "Training loss comparison of six CNN models",
+        "credit": "MSc research report, CUSAT",
+        "width": 511,
+        "height": 324,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-09.jpg",
+        "alt": "Validation accuracy comparison of six CNN models",
+        "caption": "Validation accuracy comparison of six CNN models",
+        "credit": "MSc research report, CUSAT",
+        "width": 949,
+        "height": 515,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-10.jpg",
+        "alt": "Validation loss comparison of six CNN models",
+        "caption": "Validation loss comparison of six CNN models",
+        "credit": "MSc research report, CUSAT",
+        "width": 1418,
+        "height": 718,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-11.jpg",
+        "alt": "Test accuracy comparison of six trained CNN models",
+        "caption": "Test accuracy comparison of six trained CNN models",
+        "credit": "MSc research report, CUSAT",
+        "width": 1299,
+        "height": 795,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-12.jpg",
+        "alt": "Recorded acoustic samples by source angle",
+        "caption": "Recorded acoustic samples by source angle",
+        "credit": "MSc research report, CUSAT",
+        "width": 784,
+        "height": 470,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-21.jpg",
+        "alt": "Training loss result",
+        "caption": "Training loss result",
+        "credit": "MSc research report, CUSAT",
+        "width": 1123,
+        "height": 618,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-22.png",
+        "alt": "Training accuracy result",
+        "caption": "Training accuracy result",
+        "credit": "MSc research report, CUSAT",
+        "width": 887,
+        "height": 563,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-23.png",
+        "alt": "Classification confusion matrix",
+        "caption": "Classification confusion matrix",
+        "credit": "MSc research report, CUSAT",
+        "width": 720,
+        "height": 504,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-24.png",
+        "alt": "Precision recall analysis",
+        "caption": "Precision recall analysis",
+        "credit": "MSc research report, CUSAT",
+        "width": 2951,
+        "height": 1693,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-25.jpg",
+        "alt": "Training loss result",
+        "caption": "Training loss result",
+        "credit": "MSc research report, CUSAT",
+        "width": 1123,
+        "height": 618,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-26.jpg",
+        "alt": "Training accuracy result",
+        "caption": "Training accuracy result",
+        "credit": "MSc research report, CUSAT",
+        "width": 1123,
+        "height": 618,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-27.png",
+        "alt": "Classification confusion matrix",
+        "caption": "Classification confusion matrix",
+        "credit": "MSc research report, CUSAT",
+        "width": 720,
+        "height": 504,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/MSC-28.png",
+        "alt": "Precision recall analysis",
+        "caption": "Precision recall analysis",
+        "credit": "MSc research report, CUSAT",
+        "width": 3147,
+        "height": 1831,
+        "section": "results"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-01.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 346,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-02.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 346,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-03.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 346,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-04.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 346,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-05.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-06.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-07.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-08.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-09.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-11.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/binaural-sound-localisation/TRAINING-01-PHOTO-12.jpg",
+        "alt": "Acoustic equipment photograph",
+        "caption": "Acoustic equipment photograph",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 347,
+        "section": "setup"
+      }
+    ],
+    "featured": {
+      "src": "/assets/images/galleries/binaural-sound-localisation/MSC-15.jpg",
+      "alt": "Acoustic experiment setup",
+      "caption": "Acoustic experiment setup",
+      "credit": "MSc research report, CUSAT",
+      "width": 4032,
+      "height": 2268,
+      "section": "setup"
+    }
+  },
+  "parkinsonian-assistive-device": {
+    "assets": [
+      {
+        "src": "/assets/images/galleries/parkinsonian-assistive-device/TRAINING-03-PHOTO-01.png",
+        "alt": "Biomedical equipment prototype",
+        "caption": "Biomedical equipment prototype",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 258,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/parkinsonian-assistive-device/TRAINING-03-PHOTO-02.png",
+        "alt": "Embedded sensor prototype",
+        "caption": "Embedded sensor prototype",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 258,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/parkinsonian-assistive-device/TRAINING-03-PHOTO-04.png",
+        "alt": "Biomedical instrumentation test setup",
+        "caption": "Biomedical instrumentation test setup",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 258,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/parkinsonian-assistive-device/TRAINING-03-PHOTO-07.png",
+        "alt": "Microcontroller-based prototype",
+        "caption": "Microcontroller-based prototype",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 258,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/parkinsonian-assistive-device/TRAINING-03-PHOTO-13.png",
+        "alt": "Experimental prototype component",
+        "caption": "Experimental prototype component",
+        "credit": "Research experience photographs",
+        "width": 258,
+        "height": 258,
+        "section": "setup"
+      }
+    ]
+  },
+  "marine-acoustic-sensing": {
+    "assets": [
+      {
+        "src": "/assets/images/galleries/marine-acoustic-sensing/TRAINING-02-PHOTO-01.png",
+        "alt": "Marine acoustic instrumentation",
+        "caption": "Marine acoustic instrumentation",
+        "credit": "CUSAT marine acoustic project",
+        "width": 467,
+        "height": 525,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/marine-acoustic-sensing/TRAINING-02-PHOTO-02.png",
+        "alt": "Marine acoustic instrumentation",
+        "caption": "Marine acoustic instrumentation",
+        "credit": "CUSAT marine acoustic project",
+        "width": 467,
+        "height": 525,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/marine-acoustic-sensing/TRAINING-02-PHOTO-03.png",
+        "alt": "Marine acoustic instrumentation",
+        "caption": "Marine acoustic instrumentation",
+        "credit": "CUSAT marine acoustic project",
+        "width": 467,
+        "height": 525,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/marine-acoustic-sensing/TRAINING-02-PHOTO-04.png",
+        "alt": "Marine acoustic instrumentation",
+        "caption": "Marine acoustic instrumentation",
+        "credit": "CUSAT marine acoustic project",
+        "width": 467,
+        "height": 525,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/marine-acoustic-sensing/TRAINING-02-PHOTO-05.png",
+        "alt": "Marine acoustic instrumentation",
+        "caption": "Marine acoustic instrumentation",
+        "credit": "CUSAT marine acoustic project",
+        "width": 467,
+        "height": 525,
+        "section": "setup"
+      },
+      {
+        "src": "/assets/images/galleries/marine-acoustic-sensing/TRAINING-02-PHOTO-06.png",
+        "alt": "Marine acoustic instrumentation",
+        "caption": "Marine acoustic instrumentation",
+        "credit": "CUSAT marine acoustic project",
+        "width": 467,
+        "height": 525,
+        "section": "setup"
+      }
+    ]
+  },
+  "embedded-industry-4": {
+    "assets": [
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-01.png",
+        "alt": "Engineering prototype and training",
+        "caption": "Engineering prototype and training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "embedded"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-02.png",
+        "alt": "Engineering prototype and training",
+        "caption": "Engineering prototype and training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-03.png",
+        "alt": "Engineering prototype and training",
+        "caption": "Engineering prototype and training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-07.png",
+        "alt": "Engineering prototype and training",
+        "caption": "Engineering prototype and training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-04.png",
+        "alt": "Fabricated prototype enclosures",
+        "caption": "Fabricated prototype enclosures",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "training"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-05.png",
+        "alt": "Technical demonstration",
+        "caption": "Technical demonstration",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-06.png",
+        "alt": "Embedded electronics prototyping",
+        "caption": "Embedded electronics prototyping",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-08.png",
+        "alt": "Wearable prototype",
+        "caption": "Wearable prototype",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "training"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-09.png",
+        "alt": "Technical training presentation",
+        "caption": "Technical training presentation",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-10.png",
+        "alt": "Hands-on engineering training",
+        "caption": "Hands-on engineering training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-11.png",
+        "alt": "Mobile robotics prototype",
+        "caption": "Mobile robotics prototype",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-13.png",
+        "alt": "Workshop fabrication",
+        "caption": "Workshop fabrication",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-14.png",
+        "alt": "Assembled electronic prototype",
+        "caption": "Assembled electronic prototype",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-15.png",
+        "alt": "Fabricated components",
+        "caption": "Fabricated components",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "fabrication"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-17.png",
+        "alt": "Embedded hardware prototype",
+        "caption": "Embedded hardware prototype",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-18.png",
+        "alt": "Workshop training",
+        "caption": "Workshop training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-19.png",
+        "alt": "Electronics prototype testing",
+        "caption": "Electronics prototype testing",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-22.png",
+        "alt": "Mechanical testing equipment",
+        "caption": "Mechanical testing equipment",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-23.png",
+        "alt": "Workshop equipment demonstration",
+        "caption": "Workshop equipment demonstration",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-24.png",
+        "alt": "Embedded sensing prototype",
+        "caption": "Embedded sensing prototype",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "training"
+      },
+      {
+        "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-25.png",
+        "alt": "Collaborative practical training",
+        "caption": "Collaborative practical training",
+        "credit": "Research experience photographs",
+        "width": 204,
+        "height": 204,
+        "section": "robotics"
+      }
+    ],
+    "featured": {
+      "src": "/assets/images/galleries/embedded-industry-4/TRAINING-04-PHOTO-02.png",
+      "alt": "Engineering prototype and training",
+      "caption": "Engineering prototype and training",
+      "credit": "Research experience photographs",
+      "width": 204,
+      "height": 204,
+      "section": "robotics"
+    }
+  }
+}

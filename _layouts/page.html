@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<div class="shell">
+  <header class="page-heading">
+    <p class="eyebrow">{{ page.eyebrow | default: 'Research & engineering' }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.intro %}<p class="page-intro">{{ page.intro }}</p>{% endif %}
+  </header>
+  <div class="reading-layout">
+    <aside class="section-index">
+      <p class="eyebrow">Explore</p>
+      <nav aria-label="Related sections"><ul>
+        <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li><a href="{{ '/education/' | relative_url }}">Education</a></li>
+        <li><a href="{{ '/experience/' | relative_url }}">Experience</a></li>
+        <li><a href="{{ '/skills/' | relative_url }}">Skills</a></li>
+        <li><a href="{{ '/teaching/' | relative_url }}">Teaching</a></li>
+      </ul></nav>
+    </aside>
+    <div class="prose">{% include rendered-content.html %}</div>
+  </div>
+</div>

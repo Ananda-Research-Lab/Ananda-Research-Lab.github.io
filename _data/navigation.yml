@@ -1,0 +1,26 @@
+- title: Home
+  url: /
+- title: Profile
+  children:
+    - title: About
+      url: /about/
+    - title: Education
+      url: /education/
+    - title: Work experience
+      url: /experience/
+    - title: Technical skills
+      url: /skills/
+    - title: Teaching and mentoring
+      url: /teaching/
+- title: Projects
+  children:
+    - title: Research projects
+      url: /research/
+    - title: Engineering projects
+      url: /engineering/
+- title: Publications
+  url: /publications/
+- title: Research interests
+  url: /interests/
+- title: CV & Contact
+  url: /contact/
